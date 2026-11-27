@@ -2,6 +2,7 @@ import React from 'react';
 import NestingDemo1 from './NestingDemo1';
 import NestingDemo2 from './NestingDemo2';
 import NestingDemo3 from './NestingDemo3';
+import NestingDemo4 from './NestingDemo4';
 import { translate as t } from '../../../i18n/i18n';
 export const Nesting = () => {
   return (
@@ -12,6 +13,7 @@ export const Nesting = () => {
         <NestingDemo1 />
         <NestingDemo2 />
         <NestingDemo3 />
+        <NestingDemo4 />
       </div>
     </>
   );

@@ -252,6 +252,38 @@ console.log(path.toString()) // M0 0, L0 100`}
           );
         })}
       </ul>
+
+      <h2>Geometry, Composition, Transforms &amp; Output Adapters</h2>
+      <p class="inline-code">
+        Powered by <code>@joemaddalone/path@^2.4.0</code>, every{' '}
+        <code>Path</code> instance also includes DOM-free geometry metrics,
+        composition utilities, baked 2D transforms, and Canvas/descriptor
+        adapters:
+      </p>
+      <ul class="inline-code" >
+        <li>
+          <b>Cursor &amp; Geometry Metrics:</b> <code>currentPoint</code>,{' '}
+          <code>startPoint</code>, <code>getBBox()</code>,{' '}
+          <code>getTotalLength()</code>, <code>getPointAtLength(d)</code>,{' '}
+          <code>getTangentAt(d)</code>
+        </li>
+        <li>
+          <b>Composition &amp; Normalization:</b> <code>clone()</code> (preserves{' '}
+          <code>toComponent()</code>), <code>concat(...paths)</code> /{' '}
+          <code>add(...paths)</code>, <code>reverse()</code>,{' '}
+          <code>toAbsolute()</code>, <code>toRelative()</code>
+        </li>
+        <li>
+          <b>Baked 2D Transforms:</b> <code>translate(dx, dy)</code>,{' '}
+          <code>scale(sx, sy?, ox?, oy?)</code>,{' '}
+          <code>rotate(deg, ox?, oy?)</code>, <code>transform(matrix)</code>
+        </li>
+        <li>
+          <b>Output Adapters:</b> <code>toComponent(props)</code>,{' '}
+          <code>toCanvas(ctx, options?)</code>, <code>toPath2D()</code>,{' '}
+          <code>toDescriptor(attributes?)</code>, <code>toElement(attrs, options?)</code>
+        </li>
+      </ul>
     </>
   );
 };

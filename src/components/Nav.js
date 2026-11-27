@@ -29,6 +29,9 @@ export const Nav = ({ overlay }) => {
           <NavLink className='item' to='/tocomponent'>
             .toComponent()
           </NavLink>
+          <NavLink className='item' to='/usepath'>
+            usePath
+          </NavLink>
         </div>
       </div>
       <div className='item'>
@@ -72,11 +75,20 @@ export const Nav = ({ overlay }) => {
           <NavLink className='item' to={`/centerend`}>
             centerEnd
           </NavLink>
+          <NavLink className='item' to='/transforms'>
+            Transforms
+          </NavLink>
         </div>
       </div>
       <div className='item'>
         <div className='active  header'>{t('nav.additionalComponents')}</div>
         <div className='menu'>
+          <NavLink className='item' to='/alongpath'>
+            AlongPath
+          </NavLink>
+          <NavLink className='item' to='/canvaspath'>
+            CanvasPath
+          </NavLink>
           <NavLink className='item' to={`/distance`}>
             Distance
           </NavLink>

@@ -21,6 +21,10 @@ import { SvgDemo } from './components/pages/svg/SvgDemo';
 import { DistanceDemo } from './components/pages/distance/DistanceDemo';
 import { ToComponent } from './components/pages/ToComponent';
 import { PathIntro } from './components/pages/PathIntro';
+import { TransformsDemo } from './components/pages/transforms/TransformsDemo';
+import { UsePathDemo } from './components/pages/usepath/UsePathDemo';
+import { AlongPathDemo } from './components/pages/alongpath/AlongPathDemo';
+import { CanvasPathDemo } from './components/pages/canvaspath/CanvasPathDemo';
 import ScrollToTop from './components/ScrollToTop';
 import { Line, Svg } from 'react-svg-path';
 
@@ -108,6 +112,10 @@ const App = () => {
             <Route exact path={`/centerend`} render={() => <CenterEndDemo />} />
             <Route exact path={`/distance`} render={() => <DistanceDemo />} />
             <Route exact path={`/svg`} render={() => <SvgDemo />} />
+            <Route exact path={`/transforms`} render={() => <TransformsDemo />} />
+            <Route exact path={`/usepath`} render={() => <UsePathDemo />} />
+            <Route exact path={`/alongpath`} render={() => <AlongPathDemo />} />
+            <Route exact path={`/canvaspath`} render={() => <CanvasPathDemo />} />
             <div className='basic-shapes'>
               {shapesDemos.map((s, i) => (
                 <Route

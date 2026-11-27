@@ -1,5 +1,5 @@
 import React from 'react';
-import { Svg, RegPolygon, Circle, Square, PathMerge } from 'react-svg-path';
+import { Svg, RegPolygon, Circle, Square, Rect, PathMerge } from 'react-svg-path';
 import { translate as t } from '../../../i18n/i18n';
 import './MergeDemo.css';
 
@@ -75,7 +75,34 @@ export const MergeDemo = () => (
     <Square size={60} />
     <Circle size={25} cy={58} />
   </RegPolygon>
-  <Circle size='10' cx={100} cy={100} />
+  <Circle size={10} cx={100} cy={100} />
+</PathMerge>
+`.trim()}
+        </code>
+      </div>
+    </div>
+    <h2>Cutouts &amp; Baked Transforms</h2>
+    <p class="inline-code">
+      <code>&lt;PathMerge&gt;</code> composes paths directly via{' '}
+      <code>Path.concat()</code> and supports baked transform props (
+      <code>rotate</code>, <code>scale</code>, <code>translate</code>,{' '}
+      <code>matrix</code>, <code>reverse</code>, <code>coordinateMode</code>).
+      Combine <code>reverse</code> on an inner shape with{' '}
+      <code>fillRule=&quot;evenodd&quot;</code> to create compound cutouts:
+    </p>
+    <div>
+      <Svg width={200} height={200} scale>
+        <PathMerge fillRule='evenodd' fill='#224367' rotate={15}>
+          <Rect width={120} height={120} cx={100} cy={100} />
+          <Circle size={55} cx={100} cy={100} reverse />
+        </PathMerge>
+      </Svg>
+      <div>
+        <code>
+          {`
+<PathMerge fillRule="evenodd" fill="#224367" rotate={15}>
+  <Rect width={120} height={120} cx={100} cy={100} />
+  <Circle size={55} cx={100} cy={100} reverse />
 </PathMerge>
 `.trim()}
         </code>

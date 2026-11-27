@@ -217,6 +217,16 @@ code {
   display: block;
 }
 
+.inline-code code {
+  padding: 4px;
+  margin: 4px;
+  background-color: #f8f8f8;
+  margin-left: 0;
+  white-space: pre-wrap;
+  unicode-bidi: embed;
+  display: inline;
+}
+
 path {
   shape-rendering: geometricPrecision;
 }
@@ -390,4 +400,3 @@ a:hover {
 .flex-shrink-1 {
   flex-shrink: 1;
 }
-
