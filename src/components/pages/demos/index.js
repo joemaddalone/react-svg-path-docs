@@ -11,6 +11,7 @@ import Dimensions from "../../demos/complex/Dimensions/Dimensions";
 import TargetDemo from "../../demos/targets/TargetDemo";
 import Clock from "../../demos/complex/Clock";
 import Elements from "../../demos/Elements";
+import Particles from "../../demos/complex/Particles";
 export const Demos = () => {
   const pieData = [
     {
@@ -73,6 +74,17 @@ export const Demos = () => {
           <Elements />
           <a
             href="https://github.com/joemaddalone/react-svg-path-docs/blob/master/src/components/demos/Elements"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            {t("common.source")}
+          </a>
+        </div>
+        <div style={{ margin: 20, display: "flex", flexDirection: "column", maxWidth: 850 }}>
+          <h4>Particles</h4>
+          <Particles width={850} height={120} style={{ outline: '2px solid rebeccapurple', borderRadius: 8 }} />
+          <a
+            href="https://github.com/joemaddalone/react-svg-path-docs/blob/master/src/components/demos/complex/Particles"
             rel="noopener noreferrer"
             target="_blank"
           >

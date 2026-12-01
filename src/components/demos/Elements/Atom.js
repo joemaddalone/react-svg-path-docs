@@ -28,7 +28,7 @@ const Atom = ({ cx, cy, shells, circ = 350 }) => {
           className="ring"
           style={{ animationDuration: `${times[i] / 1000}s` }}
         >
-          <Circle size={s} fill="none" stroke="#222" strokeWidth={0.5} />
+          <Circle size={s} fill="none" stroke="#999" strokeWidth={1} />
           {shellPoints[i].map((p, q) => {
             return (
               <Circle
